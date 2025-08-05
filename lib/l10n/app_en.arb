@@ -1,0 +1,263 @@
+{
+    "@@locale": "en",
+    "loginTitle": "Login to Continue",
+    "@loginTitle": {
+        "description": "Main heading on the login screen."
+    },
+    "loginSubtitle": "Join 5M+ users trusting us.",
+    "@loginSubtitle": {
+        "description": "Subheading below the login title encouraging users to sign in."
+    },
+    "continueWithGoogle": "Continue with Google",
+    "@continueWithGoogle": {
+        "description": "Button text for logging in using Google."
+    },
+    "continueWithApple": "Continue with Apple",
+    "@continueWithApple": {
+        "description": "Button text for logging in using Apple."
+    },
+    "voiceLabel": "Voice",
+    "@voiceLabel": {
+        "description": "Label for the voice screen in the bottom navigation bar."
+    },
+    "cameraLabel": "Camera",
+    "@cameraLabel": {
+        "description": "Label for the camera screen in the bottom navigation bar."
+    },
+    "writeToTranslate": "Write to translate",
+    "@writeToTranslate": {
+        "description": "Hint text shown in the input field for translation."
+    },
+    "clear": "Clear",
+    "@clear": {
+        "description": "Button to clear the input text."
+    },
+    "translate": "Translate",
+    "@translate": {
+        "description": "Button to translate the entered text."
+    },
+    "tapMicToTalk": "Tap Mic to talk",
+    "@tapMicToTalk": {
+        "description": "Default placeholder when no speech is captured."
+    },
+    "chooseLanguageTitle": "Choose Language",
+    "@chooseLanguageTitle": {
+        "description": "Title in the AppBar for selecting a language."
+    },
+    "searchHint": "Search",
+    "@searchHint": {
+        "description": "Hint text for the language search field."
+    },
+    "freeSectionTitle": "Free",
+    "@freeSectionTitle": {
+        "description": "Label for free language section."
+    },
+    "settingsTitle": "Settings",
+    "@settingsTitle": {
+        "description": "Title of the settings screen."
+    },
+    "becomePro": "Become Pro",
+    "@becomePro": {
+        "description": "Button label to prompt user to upgrade to Pro version."
+    },
+    "termsAndConditions": "Terms & Condition",
+    "@termsAndConditions": {
+        "description": "Label for navigating to terms and conditions screen."
+    },
+    "subscriptionManagement": "Subscription Management",
+    "@subscriptionManagement": {
+        "description": "Label for navigating to manage subscriptions."
+    },
+    "supportAndFaq": "Support & FAQ’s",
+    "@supportAndFaq": {
+        "description": "Label for navigating to support and frequently asked questions."
+    },
+    "privacyPolicy": "Privacy Policy",
+    "@privacyPolicy": {
+        "description": "Label for navigating to privacy policy screen."
+    },
+    "logout": "Logout",
+    "@logout": {
+        "description": "Label for logout button."
+    },
+    "yourPlanTitle": "Your Plan",
+    "@yourPlanTitle": {
+        "description": "App bar title for the subscription plan page."
+    },
+    "premiumPlanLabel": "Premium Plan - $4.99/month",
+    "@premiumPlanLabel": {
+        "description": "Label showing the user's active premium subscription plan and its price."
+    },
+    "renewsLabel": "Renews: Jan 15, 2025",
+    "@renewsLabel": {
+        "description": "Label indicating the subscription renewal date."
+    },
+    "cancelLabel": "Cancel",
+    "@cancelLabel": {
+        "description": "Button text to cancel the active subscription."
+    },
+    "maskedCardNumber": "1234 **** **** **82",
+    "@maskedCardNumber": {
+        "description": "Displayed partially hidden card number."
+    },
+    "addNewCardLabel": "Add New Card",
+    "@addNewCardLabel": {
+        "description": "Button label to add a new payment method."
+    },
+    "supportFaqTitle": "Support/FAQ",
+    "@supportFaqTitle": {
+        "description": "AppBar title for the FAQ support page."
+    },
+    "faq1Question": "How does the translator app work?",
+    "@faq1Question": {
+        "description": "First FAQ question displayed in both the box and list."
+    },
+    "faq1Answer": "The app uses advanced AI and machine\nlearning to translate text, speech, or\nimages in real time. You can type, speak,\nor scan text, and the app will convert it\ninto your desired language.",
+    "@faq1Answer": {
+        "description": "Answer to the first FAQ question."
+    },
+    "faq2Question": "Does the app work offline?",
+    "@faq2Question": {
+        "description": "Second FAQ question."
+    },
+    "faq3Question": "Can I translate spoken conversations in\nreal time?",
+    "@faq3Question": {
+        "description": "Third FAQ question about real-time spoken translation."
+    },
+    "faq4Question": "Is my data secure when using the app?",
+    "@faq4Question": {
+        "description": "Fourth FAQ question about data security."
+    },
+    "faqQ5": "Which languages are supported by the app?",
+    "@faqQ5": {
+        "description": "FAQ question about supported languages in the app."
+    },
+    "faqContactPrompt": "For any query connect with us",
+    "@faqContactPrompt": {
+        "description": "Text shown before displaying support email address."
+    },
+    "faqSupportEmail": "support@app.com",
+    "@faqSupportEmail": {
+        "description": "Support contact email shown on FAQ page."
+    },
+    "privacyPolicyTitle": "Privacy Policy",
+    "@privacyPolicyTitle": {
+        "description": "Title of the Privacy Policy screen."
+    },
+    "privacyIntro": "Thank you for using [Your Translator App Name]. We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our app.",
+    "@privacyIntro": {
+        "description": "Introduction text for the privacy policy."
+    },
+    "section1Title": "1. Information We Collect",
+    "@section1Title": {
+        "description": "Title for the 'Information We Collect' section."
+    },
+    "section1aTitle": "a. Personal Data",
+    "@section1aTitle": {
+        "description": "Subsection title for personal data information."
+    },
+    "section1aText1": "  If you create an account, we may collect",
+    "@section1aText1": {
+        "description": "First bullet point under personal data."
+    },
+    "section1aText2": "  your name, email address, and login",
+    "@section1aText2": {
+        "description": "Second line of the account creation data."
+    },
+    "section1aText3": "  credentials.",
+    "@section1aText3": {
+        "description": "Third line of the account creation data."
+    },
+    "section1aText4": "  If you contact support, we may collect your",
+    "@section1aText4": {
+        "description": "Bullet point for support contact data."
+    },
+    "section1aText5": "  email and any messages you send.",
+    "@section1aText5": {
+        "description": "Continuation of support contact data."
+    },
+    "section1bTitle": "b. Translation Data",
+    "@section1bTitle": {
+        "description": "Subtitle for translation data section."
+    },
+    "section1bText1": "  Text/Speech Input: When you enter text or",
+    "@section1bText1": {
+        "description": "Bullet point for text/speech input data collection."
+    },
+    "section1bText2": "  use voice translation, the content is",
+    "@section1bText2": {
+        "description": "Continuation of voice translation data."
+    },
+    "section1bText3": "  processed to provide translations.",
+    "@section1bText3": {
+        "description": "Completion of voice translation bullet."
+    },
+    "section1bText4": "  Camera/Image Data: If you use image",
+    "@section1bText4": {
+        "description": "Bullet point for image translation data."
+    },
+    "section1bText5": "  translation, we process the text extracted",
+    "@section1bText5": {
+        "description": "Continuation of image translation data."
+    },
+    "section1bText6": "  from images but do not store the images.",
+    "@section1bText6": {
+        "description": "Completion of image translation bullet."
+    },
+    "section1cTitle": "c. Usage & Analytics",
+    "@section1cTitle": {
+        "description": "Subtitle for usage and analytics section."
+    },
+    "section1cText1": "  Data We collect app usage data (e.g features",
+    "@section1cText1": {
+        "description": "Bullet point for app usage data collection."
+    },
+    "section1cText2": "   used, session duration) to improve",
+    "@section1cText2": {
+        "description": "Continuation of app usage data."
+    },
+    "section1cText3": "  performance.",
+    "@section1cText3": {
+        "description": "Final part of app usage data bullet."
+    },
+    "section1cText4": "  Device information (e.g., OS version,",
+    "@section1cText4": {
+        "description": "Bullet point for device info collection."
+    },
+    "section1cText5": "  model) may be collected for",
+    "@section1cText5": {
+        "description": "Continuation of device info bullet."
+    },
+    "section1cText6": "  troubleshooting.",
+    "@section1cText6": {
+        "description": "Completion of device info bullet."
+    },
+    "section1dTitle": "d. Permissions",
+    "@section1dTitle": {
+        "description": "Subtitle for app permissions section."
+    },
+    "section1dText1": "  Microphone: Required for voice translation",
+    "@section1dText1": {
+        "description": "Bullet for microphone permission."
+    },
+    "section1dText2": "  (processed in real-time).",
+    "@section1dText2": {
+        "description": "Clarification for microphone permission."
+    },
+    "section1dText3": "  Camera: Used for scanning and translating",
+    "@section1dText3": {
+        "description": "Bullet for camera permission."
+    },
+    "section1dText4": "  text in images.",
+    "@section1dText4": {
+        "description": "Clarification for camera permission."
+    },
+    "section1dText5": "  Storage (Optional): If you save translations",
+    "@section1dText5": {
+        "description": "Bullet for storage permission."
+    },
+    "section1dText6": "  or download language packs",
+    "@section1dText6": {
+        "description": "Clarification for storage permission."
+    }
+}

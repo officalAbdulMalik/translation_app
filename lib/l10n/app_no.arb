@@ -1,0 +1,263 @@
+{
+    "@@locale": "no",
+    "loginTitle": "Logg inn for å fortsette",
+    "@loginTitle": {
+        "description": "Main heading on the login screen."
+    },
+    "loginSubtitle": "Bli med 5M+ brukere som stoler på oss.",
+    "@loginSubtitle": {
+        "description": "Subheading below the login title encouraging users to sign in."
+    },
+    "continueWithGoogle": "Fortsett med Google",
+    "@continueWithGoogle": {
+        "description": "Button text for logging in using Google."
+    },
+    "continueWithApple": "Fortsett med Apple",
+    "@continueWithApple": {
+        "description": "Button text for logging in using Apple."
+    },
+    "voiceLabel": "Stemme",
+    "@voiceLabel": {
+        "description": "Label for the voice screen in the bottom navigation bar."
+    },
+    "cameraLabel": "Kamera",
+    "@cameraLabel": {
+        "description": "Label for the camera screen in the bottom navigation bar."
+    },
+    "writeToTranslate": "Skriv for å oversette",
+    "@writeToTranslate": {
+        "description": "Hint text shown in the input field for translation."
+    },
+    "clear": "Tøm",
+    "@clear": {
+        "description": "Button to clear the input text."
+    },
+    "translate": "Oversett",
+    "@translate": {
+        "description": "Button to translate the entered text."
+    },
+    "tapMicToTalk": "Trykk på mikrofonen for å snakke",
+    "@tapMicToTalk": {
+        "description": "Default placeholder when no speech is captured."
+    },
+    "chooseLanguageTitle": "Velg språk",
+    "@chooseLanguageTitle": {
+        "description": "Title in the AppBar for selecting a language."
+    },
+    "searchHint": "Søk",
+    "@searchHint": {
+        "description": "Hint text for the language search field."
+    },
+    "freeSectionTitle": "Gratis",
+    "@freeSectionTitle": {
+        "description": "Label for free language section."
+    },
+    "settingsTitle": "Innstillinger",
+    "@settingsTitle": {
+        "description": "Title of the settings screen."
+    },
+    "becomePro": "Bli Pro",
+    "@becomePro": {
+        "description": "Button label to prompt user to upgrade to Pro version."
+    },
+    "termsAndConditions": "Vilkår og betingelser",
+    "@termsAndConditions": {
+        "description": "Label for navigating to terms and conditions screen."
+    },
+    "subscriptionManagement": "Abonnementshåndtering",
+    "@subscriptionManagement": {
+        "description": "Label for navigating to manage subscriptions."
+    },
+    "supportAndFaq": "Støtte og FAQ",
+    "@supportAndFaq": {
+        "description": "Label for navigating to support and frequently asked questions."
+    },
+    "privacyPolicy": "Personvernerklæring",
+    "@privacyPolicy": {
+        "description": "Label for navigating to privacy policy screen."
+    },
+    "logout": "Logg ut",
+    "@logout": {
+        "description": "Label for logout button."
+    },
+    "yourPlanTitle": "Ditt abonnement",
+    "@yourPlanTitle": {
+        "description": "App bar title for the subscription plan page."
+    },
+    "premiumPlanLabel": "Premium-abonnement – 49 kr/måned",
+    "@premiumPlanLabel": {
+        "description": "Label showing the user's active premium subscription plan and its price."
+    },
+    "renewsLabel": "Fornyes: 15. jan. 2025",
+    "@renewsLabel": {
+        "description": "Label indicating the subscription renewal date."
+    },
+    "cancelLabel": "Avbryt",
+    "@cancelLabel": {
+        "description": "Button text to cancel the active subscription."
+    },
+    "maskedCardNumber": "1234 **** **** **82",
+    "@maskedCardNumber": {
+        "description": "Displayed partially hidden card number."
+    },
+    "addNewCardLabel": "Legg til nytt kort",
+    "@addNewCardLabel": {
+        "description": "Button label to add a new payment method."
+    },
+    "supportFaqTitle": "Støtte/FAQ",
+    "@supportFaqTitle": {
+        "description": "AppBar title for the FAQ support page."
+    },
+    "faq1Question": "Hvordan fungerer oversetterappen?",
+    "@faq1Question": {
+        "description": "First FAQ question displayed in both the box and list."
+    },
+    "faq1Answer": "Appen bruker avansert AI og maskinlæring for å oversette tekst, tale eller bilder i sanntid. Du kan skrive, snakke eller skanne tekst, og appen vil oversette til ønsket språk.",
+    "@faq1Answer": {
+        "description": "Answer to the first FAQ question."
+    },
+    "faq2Question": "Fungerer appen uten internett?",
+    "@faq2Question": {
+        "description": "Second FAQ question."
+    },
+    "faq3Question": "Kan jeg oversette talte samtaler i sanntid?",
+    "@faq3Question": {
+        "description": "Third FAQ question about real-time spoken translation."
+    },
+    "faq4Question": "Er dataene mine sikre når jeg bruker appen?",
+    "@faq4Question": {
+        "description": "Fourth FAQ question about data security."
+    },
+    "faqQ5": "Hvilke språk støttes av appen?",
+    "@faqQ5": {
+        "description": "FAQ question about supported languages in the app."
+    },
+    "faqContactPrompt": "For spørsmål, kontakt oss på",
+    "@faqContactPrompt": {
+        "description": "Text shown before displaying support email address."
+    },
+    "faqSupportEmail": "support@app.com",
+    "@faqSupportEmail": {
+        "description": "Support contact email shown on FAQ page."
+    },
+    "privacyPolicyTitle": "Personvernerklæring",
+    "@privacyPolicyTitle": {
+        "description": "Title of the Privacy Policy screen."
+    },
+    "privacyIntro": "Takk for at du bruker [Din Oversetterapp]. Vi respekterer ditt personvern og forplikter oss til å beskytte dine personlige data. Denne personvernerklæringen forklarer hvordan vi samler inn, bruker, avslører og beskytter informasjonen din når du bruker appen vår.",
+    "@privacyIntro": {
+        "description": "Introduction text for the privacy policy."
+    },
+    "section1Title": "1. Informasjonen vi samler inn",
+    "@section1Title": {
+        "description": "Title for the 'Information We Collect' section."
+    },
+    "section1aTitle": "a. Personlige data",
+    "@section1aTitle": {
+        "description": "Subsection title for personal data information."
+    },
+    "section1aText1": "  Hvis du oppretter en konto, kan vi samle inn",
+    "@section1aText1": {
+        "description": "Første punkt under personopplysninger."
+    },
+    "section1aText2": "  navnet ditt, e-postadressen og innloggings",
+    "@section1aText2": {
+        "description": "Andre linje av kontoopprettelsesdata."
+    },
+    "section1aText3": " informasjon.",
+    "@section1aText3": {
+        "description": "Tredje linje av kontoopprettelsesdata."
+    },
+    "section1aText4": "  Hvis du kontakter kundestøtte, kan vi samle ",
+    "@section1aText4": {
+        "description": "Punkt for kundestøttekontakt-data."
+    },
+    "section1aText5": "   inn e-posten din og eventuelle meldinger du  sender.",
+    "@section1aText5": {
+        "description": "Fortsettelse av kundestøttekontakt-data."
+    },
+    "section1bTitle": "b. Oversettelsesdata",
+    "@section1bTitle": {
+        "description": "Undertittel for oversettelsesdataseksjonen."
+    },
+    "section1bText1": "  Tekst-/Taleinngang: Når du skriver inn tekst",
+    "@section1bText1": {
+        "description": "Punkt for tekst-/taleinngangsdatainnsamling."
+    },
+    "section1bText2": "  eller bruker stemmeoversettelse, behandles innholdet",
+    "@section1bText2": {
+        "description": "Fortsettelse av stemmeoversettelsesdata."
+    },
+    "section1bText3": "  for å levere oversettelser.",
+    "@section1bText3": {
+        "description": "Fullføring av stemmeoversettelsespunkt."
+    },
+    "section1bText4": "  Kamera-/Bildedata: Hvis du bruker bilde",
+    "@section1bText4": {
+        "description": "Punkt for bildeoversettelsesdata."
+    },
+    "section1bText5": "  oversettelse, behandler vi teksten som trekkes ",
+    "@section1bText5": {
+        "description": "Fortsettelse av bildeoversettelsesdata."
+    },
+    "section1bText6": "  ut fra bildene, men lagrer ikke bildene.",
+    "@section1bText6": {
+        "description": "Fullføring av bildeoversettelsespunkt."
+    },
+    "section1cTitle": "c. Bruk og Analyse",
+    "@section1cTitle": {
+        "description": "Undertittel for bruk og analyse seksjon."
+    },
+    "section1cText1": "  Data Vi samler inn appbruk-data (f.eks.",
+    "@section1cText1": {
+        "description": "Punkt for innsamling av appbruk-data."
+    },
+    "section1cText2": "  funksjoner brukt, varighet på økter) for å",
+    "@section1cText2": {
+        "description": "Fortsettelse av appbruk-data."
+    },
+    "section1cText3": "  forbedre ytelsen.",
+    "@section1cText3": {
+        "description": "Siste del av appbruk-data punkt."
+    },
+    "section1cText4": "  Enhetsinformasjon (f.eks. OS-versjon,",
+    "@section1cText4": {
+        "description": "Punkt for enhetsinformasjonsinnsamling."
+    },
+    "section1cText5": "  modell) kan samles inn for",
+    "@section1cText5": {
+        "description": "Fortsettelse av enhetsinformasjons-punkt."
+    },
+    "section1cText6": "feilsøking.",
+    "@section1cText6": {
+        "description": "Fullføring av enhetsinformasjonspunkt."
+    },
+    "section1dTitle": "d. Tillatelser",
+    "@section1dTitle": {
+        "description": "Undertittel for app-tillatelser seksjon."
+    },
+    "section1dText1": "  Mikrofon: Kreves for taleoversettelse",
+    "@section1dText1": {
+        "description": "Punkt for mikrofontillatelse."
+    },
+    "section1dText2": "  (behandles i sanntid).",
+    "@section1dText2": {
+        "description": "Presisering av mikrofontillatelse."
+    },
+    "section1dText3": "  Kamera: Brukes til å skanne og oversette",
+    "@section1dText3": {
+        "description": "Punkt for kameratillatelse."
+    },
+    "section1dText4": "tekst i bilder.",
+    "@section1dText4": {
+        "description": "Presisering av kameratillatelse."
+    },
+    "section1dText5": "  Lagring (valgfritt): Hvis du lagrer oversettelser",
+    "@section1dText5": {
+        "description": "Punkt for lagringstillatelse."
+    },
+    "section1dText6": "  eller laster ned språkpakker",
+    "@section1dText6": {
+        "description": "Presisering av lagringstillatelse."
+    }
+}
